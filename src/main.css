@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+.spot-swiper .swiper-slide {
+  width: auto;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+  color: #4B5563; 
+
+  opacity: 0;
+  pointer-events: none; 
+  transition: opacity 0.3s ease-in-out;
+}
+
+#spot-swiper-container:hover .swiper-button-prev,
+#spot-swiper-container:hover .swiper-button-next,
+#spot-swiper-container.is-nav-active .swiper-button-prev,
+#spot-swiper-container.is-nav-active .swiper-button-next {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+@media (max-width: 640px) {
+  .swiper-button-prev,
+  .swiper-button-next {
+    display: none;
+  }
+}

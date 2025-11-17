@@ -1,0 +1,94 @@
+[
+  {
+    "id": 1,
+    "nama": "Castertrace Indoor Arena (Sawojajar)",
+    "alamat": "Jl. Danau Toba G1, Sawojajar, Malang",
+    "gambar": {
+      "indoor": "./gambar/spot/indoor_sawojajar.webp" 
+    },
+    "fasilitas": ["indoor"]
+  },
+  {
+    "id": 2,
+    "nama": "Kolam Pancing Tlogomas (Semi-Outdoor)",
+    "alamat": "Jl. Tlogomas No. 5, Tlogomas, Malang",
+    "gambar": {
+      "semi_outdoor": "./gambar/spot/semi_outdoor_tlogomas.webp" 
+    },
+    "fasilitas": ["semi_outdoor"] 
+  },
+  {
+    "id": 3,
+    "nama": "Lembah Indah Malang (Outdoor)",
+    "alamat": "Balesari, Ngajum, Kab. Malang",
+    "gambar": {
+      "outdoor": "./gambar/spot/lembah_indah_malang_outdoor.webp" 
+    },
+    "fasilitas": ["outdoor"]
+  },
+  {
+    "id": 4,
+    "nama": "Pemandian Kendedes (Lengkap)",
+    "alamat": "Jl. Candirenggo No.1, Singosari, Malang",
+    "gambar": {
+      "indoor": "./gambar/spot/indoor_kendedes.webp",  
+      "outdoor": "./gambar/spot/outdoor_kendedes.webp", 
+      "semi_outdoor": "./gambar/spot/semi-outdoor_kendedes.webp" 
+    },
+    "fasilitas": ["indoor", "outdoor", "semi_outdoor"]
+  },
+  {
+    "id": 5,
+    "nama": "Waduk Selorejo - Spot Tepi",
+    "alamat": "Ngantang, Kab. Malang",
+    "gambar": {
+      "outdoor": "./gambar/spot/waduk-selorejo_spot-tepi.webp" 
+    },
+    "fasilitas": ["outdoor"]
+  },
+  {
+    "id": 6,
+    "nama": "Kolam Pancing Indoor Sulfat",
+    "alamat": "Jl. Sulfat Agung No. 12, Blimbing, Malang",
+    "gambar": {
+      "indoor": "./gambar/spot/indoor_sulfat.webp" 
+    },
+    "fasilitas": ["indoor"]
+  },
+  {
+    "id": 7,
+    "nama": "Galatama Lele Buring (Indoor Malam)",
+    "alamat": "Jl. Mayjen Sungkono, Buring, Kedungkandang, Malang",
+    "gambar": {
+      "indoor": "./gambar/spot/indoor-malam_galatama.webp" 
+    },
+    "fasilitas": ["indoor"]
+  },
+  {
+    "id": 8,
+    "nama": "Pemancingan Taman Krida Budaya (Outdoor)",
+    "alamat": "Jl. Soekarno Hatta No.7, Jatimulyo, Malang",
+    "gambar": {
+      "outdoor": "./gambar/spot/outdoor_taman-krida.webp" 
+    },
+    "fasilitas": ["outdoor"]
+  },
+  {
+    "id": 9,
+    "nama": "Kolam Ikan Dewandaru (Indoor)",
+    "alamat": "Jl. Dewandaru No. 45, Jatimulyo, Malang",
+    "gambar": {
+      "indoor": "./gambar/spot/indoor_dewandaru.webp" 
+    },
+    "fasilitas": ["indoor"]
+  },
+  {
+    "id": 10,
+    "nama": "Saung Pancing Pakisaji (Indoor)",
+    "alamat": "Jl. Raya Pakisaji No. 88, Kab. Malang",
+    "gambar": {
+      "indoor": "./gambar/spot/indoor_pakisaji.webp" 
+    },
+    "fasilitas": ["indoor", "semi_outdoor"] 
+  }
+]

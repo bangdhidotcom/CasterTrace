@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CasterTrace - Your Fishing Adventure</title>
+    <link href="./output.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="font-poppins bg-gray-50 text-gray-800">
+
+    <header class="bg-white/80 backdrop-blur-sm sticky top-0 z-50 shadow-sm">
+        <nav class="container mx-auto px-4 flex justify-between items-center py-4">
+            <a href="#" class="text-2xl font-bold text-gray-800">
+                CasterTrace
+            </a>
+            <ul class="hidden md:flex items-center space-x-6 text-gray-600 font-medium">
+                <li><a href="#" class="hover:text-green-700">Home</a></li>
+                <li><a href="#rekomendasi-spot" class="hover:text-green-700">Rekomendasi</a></li>
+                <li><a href="#traces" class="hover:text-green-700">The Traces</a></li>
+                <li><a href="#facilities" class="hover:text-green-700">Facilities</a></li>
+                <li><a href="#gallery" class="hover:text-green-700">Gallery</a></li>
+                <li><a href="#contact" class="hover:text-green-700">Contact</a></li>
+            </ul>
+            <a href="#contact" class="hidden md:block bg-orange-500 text-white font-semibold px-5 py-2 rounded-lg hover:bg-orange-600 transition duration-300">
+                Book Now
+            </a>
+            <button class="md:hidden text-gray-800">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </nav>
+    </header>
+    <main>
+        <section id="home" class="relative h-screen flex items-center justify-center">
+            <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('./gambar/web0.webp');"></div>
+            <div class="absolute inset-0 bg-black/50"></div>
+            <div class="relative z-10 text-center text-white px-4">
+                <h1 class="text-4xl md:text-6xl font-extrabold leading-tight">
+                    Your Adventure, Your Catch, Your Trace.
+                </h1>
+                <p class="mt-4 text-lg md:text-xl max-w-2xl mx-auto text-gray-200">
+                    Discover the ultimate fishing and recreation destination where every cast is a new journey.
+                </p>
+                <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="#traces" class="bg-orange-500 text-white font-semibold px-8 py-3 rounded-lg hover:bg-orange-600 transition duration-300">
+                        Explore The Traces
+                    </a>
+                    <a href="#gallery" class="border-2 border-white text-white font-semibold px-8 py-3 rounded-lg hover:bg-white hover:text-gray-800 transition duration-300">
+                        View Gallery
+                    </a>
+                </div>
+            </div>
+        </section>
+        <section id="rekomendasi-spot" class="py-16 bg-gray-50">
+            <div class="container mx-auto px-4">
+                
+                <div id="weather-info-container" class="max-w-2xl mx-auto bg-white p-6 rounded-xl shadow-md mb-8">
+                <h2 class="text-2xl font-bold text-center mb-4">Cuaca Untuk Mancing Hari Ini</h2>
+                
+                <p id="weather-loading" class="text-center text-gray-500">Mengecek kondisi cuaca di Malang...</p>
+                </div>
+
+                <h3 class="text-2xl font-bold text-center mb-6">Rekomendasi Spot Sesuai Cuaca</h3>
+                <div id="spot-swiper-container" class="relative w-full mx-auto">
+        
+                    <div class="swiper spot-swiper overflow-hidden"> 
+                        <div class="swiper-wrapper" id="spot-slider-wrapper"> 
+                            <p id="spot-loading" class="text-gray-500 text-center w-full py-10 animate-pulse">Mencari spot terbaik untukmu...</p> 
+                        </div>
+                    </div>
+
+                    <div class="swiper-button-prev absolute top-1/2 left-0 md:left-2 lg:-left-4 transform -translate-y-1/2 cursor-pointer text-gray-500 hover:text-gray-800 transition z-10">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-10 h-10">
+                          <path fill-rule="evenodd" d="M7.72 12.53a.75.75 0 0 1 0-1.06l7.5-7.5a.75.75 0 1 1 1.06 1.06L9.31 12l6.97 6.97a.75.75 0 1 1-1.06 1.06l-7.5-7.5Z" clip-rule="evenodd" />
+                        </svg>
+                    </div>
+                    <div class="swiper-button-next absolute top-1/2 right-0 md:right-2 lg:-right-4 transform -translate-y-1/2 cursor-pointer text-gray-500 hover:text-gray-800 transition z-10">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-10 h-10">
+                          <path fill-rule="evenodd" d="M16.28 11.47a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06-1.06L14.69 12 7.72 5.03a.75.75 0 0 1 1.06-1.06l7.5 7.5Z" clip-rule="evenodd" />
+                        </svg>
+                    </div>
+
+                </div> 
+
+            </div>
+        </section>
+        <section id="about" class="py-24">
+            <div class="container mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="./gambar/web2.webp" alt="Relaxing fishing atmosphere" class="rounded-lg shadow-xl w-full">
+                </div>
+                <div>
+                    <h2 class="text-3xl font-bold mb-4">The Philosophy of the <span class="text-green-700">Trace</span></h2>
+                    <p class="mb-4 text-gray-600">
+                        CasterTrace was born from a simple idea: fishing is more than just a hobby, it's a journey. It's the trace of your line in the air, the path you explore to find the perfect spot, and the memories you create along the way.
+                    </p>
+                    <p class="text-gray-600">
+                        We are a one-stop fishing and recreation destination designed for everyone—from seasoned casters seeking legendary catches to families looking to create their first fishing story.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section id="traces" class="py-24 bg-gray-100">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl font-bold mb-2">Explore The Traces</h2>
+                <p class="max-w-2xl mx-auto text-gray-600 mb-12">
+                    We offer three distinct fishing experiences, each with its own unique character and challenges. Find the trace that calls to you.
+                </p>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition duration-300">
+                        <img src="./gambar/web3.webp" alt="River Trace" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">The River Trace</h3>
+                            <p class="text-gray-600">Experience the thrill of stream fishing with our custom-designed river course, home to agile and energetic fish species.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition duration-300">
+                        <img src="./gambar/web4.webp" alt="Lake Trace" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">The Lake Trace</h3>
+                            <p class="text-gray-600">Find your peace at our expansive main lake, the heart of CasterTrace, where our largest and most legendary catches await.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition duration-300">
+                        <img src="./gambar/web5.webp" alt="Family Trace" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">The Family Trace</h3>
+                            <p class="text-gray-600">Create lasting memories at our safe and fun-filled zone, perfect for introducing the next generation to the joys of fishing.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="facilities" class="py-24">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl font-bold mb-2">Beyond The Hook</h2>
+                <p class="max-w-2xl mx-auto text-gray-600 mb-12">
+                    A great fishing trip is more than just the catch. We provide complete facilities to ensure your comfort and enjoyment.
+                </p>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="text-lg font-bold mb-2">Lakeside Restaurant</h3>
+                        <p class="text-gray-600">Enjoy your catch of the day, expertly prepared by our chefs, or choose from our delicious menu.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="text-lg font-bold mb-2">Tackle & Gear Shop</h3>
+                        <p class="text-gray-600">All the gear you need, from beginner rods and reels to premium, hand-crafted lures.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="text-lg font-bold mb-2">Gazebos & Lounge</h3>
+                        <p class="text-gray-600">Relax and unwind in our comfortable lakeside gazebos, the perfect spot to rest and recharge.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="text-lg font-bold mb-2">Workshop Area</h3>
+                        <p class="text-gray-600">Join our weekend classes to learn new techniques and sharpen your angling skills with experts.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="gallery" class="py-24 bg-gray-100">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl font-bold mb-2">Moments on The Trace</h2>
+                <p class="max-w-2xl mx-auto text-gray-600 mb-12">
+                    See the catches, the smiles, and the beautiful scenery captured at CasterTrace.
+                </p>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div class="grid gap-4">
+                        <div><img class="h-auto max-w-full rounded-lg shadow-md" src="./gambar/web6.webp" alt="Gallery image 1"></div>
+                        <div><img class="h-auto max-w-full rounded-lg shadow-md" src="./gambar/web7.webp" alt="Gallery image 2"></div>
+                    </div>
+                    <div class="grid gap-4">
+                        <div><img class="h-auto max-w-full rounded-lg shadow-md" src="./gambar/web8.webp" alt="Gallery image 3"></div>
+                        <div><img class="h-auto max-w-full rounded-lg shadow-md" src="./gambar/web9.webp" alt="Gallery image 4"></div>
+                    </div>
+                    <div class="grid gap-4">
+                        <div><img class="h-auto max-w-full rounded-lg shadow-md" src="./gambar/web10.webp" alt="Gallery image 5"></div>
+                        <div><img class="h-auto max-w-full rounded-lg shadow-md" src="./gambar/web11.webp" alt="Gallery image 6"></div>
+                    </div>
+                    <div class="grid gap-4">
+                        <div><img class="h-auto max-w-full rounded-lg shadow-md" src="./gambar/web12.webp" alt="Gallery image 7"></div>
+                        <div><img class="h-auto max-w-full rounded-lg shadow-md" src="./gambar/web13.webp" alt="Gallery image 8"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="contact" class="py-24">
+            <div class="container mx-auto px-4">
+                <div class="text-center">
+                    <h2 class="text-3xl font-bold mb-2">Start Your Journey</h2>
+                    <p class="max-w-2xl mx-auto text-gray-600 mb-12">
+                        Have questions or ready to book your spot? Reach out to us. Our team is ready to help you plan your perfect fishing adventure.
+                    </p>
+                </div>
+                <div class="max-w-4xl mx-auto bg-white p-8 rounded-lg shadow-lg">
+                    <form action="#" method="POST">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="name" class="block mb-2 font-medium">Full Name</label>
+                                <input type="text" id="name" class="w-full border-gray-300 rounded-lg shadow-sm focus:border-green-500 focus:ring-green-500">
+                            </div>
+                            <div>
+                                <label for="email" class="block mb-2 font-medium">Email Address</label>
+                                <input type="email" id="email" class="w-full border-gray-300 rounded-lg shadow-sm focus:border-green-500 focus:ring-green-500">
+                            </div>
+                            <div class="md:col-span-2">
+                                <label for="message" class="block mb-2 font-medium">Message</label>
+                                <textarea id="message" rows="5" class="w-full border-gray-300 rounded-lg shadow-sm focus:border-green-500 focus:ring-green-500"></textarea>
+                            </div>
+                            <div class="md:col-span-2 text-center">
+                                <button type="submit" class="bg-green-700 text-white font-semibold px-8 py-3 rounded-lg hover:bg-green-800 transition duration-300">
+                                    Send Message
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+        </main>
+
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p class="font-bold text-lg mb-2">CasterTrace</p>
+            <p>&copy; 2025 CasterTrace. All Rights Reserved. Adventure Awaits.</p>
+        </div>
+    </footer>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+        <script src="./app.js"></script>
+    </body>
+</html>
